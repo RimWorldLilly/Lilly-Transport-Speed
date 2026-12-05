@@ -24,7 +24,7 @@ if errorlevel 1 (
 
 rem Build paths are anchored to this script's folder, not the caller's current directory.
 rem Normalize them to absolute paths before passing them to MSBuild. HintPath is evaluated
-rem relative to Source\Mod.csproj, so passing "..\\.." directly would point to Mods\.
+rem relative to Source\Mod.csproj, so passing "..\.." directly would point to Mods\.
 set "GAME_ROOT=%~dp0..\.."
 for %%I in ("%GAME_ROOT%") do set "GAME_ROOT=%%~fI"
 
