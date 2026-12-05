@@ -9,7 +9,7 @@ namespace Lilly.TransportSpeed
     public sealed class TransportSpeedSettings : ModSettings
     {
         private const float MinimumMultiplier = 0.1f;
-        private const float MaximumMultiplier = 10f;
+        private const float MaximumMultiplier = 100f;
 
         public float GravshipMultiplier = 1f;
         public float DefaultShuttleMultiplier = 1f;
@@ -142,7 +142,7 @@ namespace Lilly.TransportSpeed
                 false,
                 null,
                 "0.1x",
-                "10x",
+                "100x",
                 0.1f);
             Widgets.Label(valueRect, value.ToString("0.0") + "x");
             y += 42f;
