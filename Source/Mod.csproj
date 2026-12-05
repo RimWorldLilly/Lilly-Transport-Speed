@@ -9,8 +9,8 @@
     <DebugSymbols>false</DebugSymbols>
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
     <GenerateDependencyFile>false</GenerateDependencyFile>
-    <GameRoot Condition="'$(GameRoot)' == ''">$(MSBuildProjectDirectory)\..\..\..</GameRoot>
-    <HarmonyPath Condition="'$(HarmonyPath)' == ''">$(GameRoot)\..\..\workshop\content\294100\2009463077\1.7\Assemblies\0Harmony.dll</HarmonyPath>
+    <GameRoot Condition="'$(GameRoot)' == ''">$([System.IO.Path]::GetFullPath('$(MSBuildProjectDirectory)\..\..\..'))</GameRoot>
+    <HarmonyPath Condition="'$(HarmonyPath)' == ''">$([System.IO.Path]::GetFullPath('$(GameRoot)\..\..\workshop\content\294100\2009463077\1.7\Assemblies\0Harmony.dll'))</HarmonyPath>
   </PropertyGroup>
 
   <ItemGroup>
