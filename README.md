@@ -25,6 +25,7 @@ The project follows the relative-path layout and SDK target from `RimWorldLilly/
 - `Build.bat`
 - RimWorld 1.7 `Assembly-CSharp.dll` at the game root (not `RimWorldWin64_Data/Managed`)
 - Harmony 3.0 from the Workshop relative path configured in the template
-- .NET SDK 10
+- .NET SDK 10 이상
+- 빌드 스크립트는 실행 위치와 관계없이 `%~dp0`를 기준으로 게임 루트 및 Harmony 경로를 계산하고, MSBuild에 넘기기 전에 절대경로로 정규화합니다.
 
 Place this folder under `RimWorld/Mods/` and run `Build.bat` from the mod root.
