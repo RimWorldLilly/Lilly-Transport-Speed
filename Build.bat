@@ -9,12 +9,18 @@ if errorlevel 1 (
     goto :finish
 )
 
-dotnet --list-sdks | findstr /R "^10\.^|^11\.^|^12\." >nul
+dotnet --list-sdks | findstr /R "^10\." >nul
+if not errorlevel 1 goto :sdk_ok
+dotnet --list-sdks | findstr /R "^11\." >nul
+if not errorlevel 1 goto :sdk_ok
+dotnet --list-sdks | findstr /R "^12\." >nul
 if errorlevel 1 (
     echo ERROR: .NET SDK 10 or newer was not found.
     set "BUILD_EXIT_CODE=1"
     goto :finish
 )
+
+:sdk_ok
 
 rem Build paths are anchored to this script's folder, not the caller's current directory.
 rem Normalize them to absolute paths before passing them to MSBuild. HintPath is evaluated
