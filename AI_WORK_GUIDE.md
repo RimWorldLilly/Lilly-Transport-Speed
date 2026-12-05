@@ -49,7 +49,7 @@
 - 사용자의 `RimWorldModBase` README 경로 정책을 유지할 것
 - `Assembly-CSharp.dll`은 RimWorld 게임 루트에 있음. `RimWorldWin64_Data/Managed`를 사용하지 말 것
 - Harmony는 Workshop의 `2009463077/1.7/Assemblies/0Harmony.dll` 상대경로 참조를 유지할 것
-- `Build.bat`은 `GAME_ROOT`와 `HARMONY_PATH`를 스크립트 위치를 기준으로 계산한 뒤 `%%~fI`로 절대경로 정규화해서 MSBuild에 전달할 것. 상대경로 `..\\..`를 그대로 `/p:GameRoot`에 전달하지 말 것. `HintPath`는 프로젝트(Source) 디렉터리 기준으로 해석되므로 경로 기준이 달라질 수 있음.
+- `Build.bat`은 `GAME_ROOT`와 `HARMONY_PATH`를 스크립트 위치를 기준으로 계산한 뒤 `%%~fI`로 절대경로 정규화해서 MSBuild에 전달할 것. 상대경로 `..\..`를 그대로 `/p:GameRoot`에 전달하지 말 것. `HintPath`는 프로젝트(Source) 디렉터리 기준으로 해석되므로 경로 기준이 달라질 수 있음.
 - `Mod.csproj`의 기본 `GameRoot`는 `MSBuildProjectDirectory`(Source 폴더)를 기준으로 게임 루트를 계산하고 `Path.GetFullPath`로 정규화할 것.
 - 절대 경로를 Build.bat이나 csproj에 기록하지 말 것
 - 코드 수정 후 실제 SDK 10 및 사용자의 RimWorld 1.7 DLL을 사용해 빌드하고, 빌드 성공 여부를 확인할 것
