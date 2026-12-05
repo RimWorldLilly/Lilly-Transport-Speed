@@ -7,7 +7,7 @@ RimWorld 1.7 mod. Controls world-map travel speed for Gravships and shuttle flig
 - **Gravship speed multiplier**: changes the per-tick travel progress of `RimWorld.Planet.Gravship`.
 - **Default shuttle multiplier**: fallback multiplier for shuttle ThingDefs without an individual override.
 - **Per-shuttle ThingDef multiplier**: automatically lists active ThingDefs containing `CompProperties_Shuttle`, including definitions added by other mods.
-- Slider range: 0.1x to 10.0x. 1.0x is vanilla speed.
+- Slider range: 0.1x to 100.0x. 1.0x is vanilla speed.
 - Ordinary drop-pod travel is not changed because the shuttle patch checks for `CompShuttle`.
 - Fuel use, fuel-per-tile, maximum launch distance, destination selection, landing, and caravan movement are not changed.
 
