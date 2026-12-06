@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
   <name>Lilly Transport Speed</name>
   <author>Lilly</author>
@@ -17,4 +17,4 @@
   <loadAfter>
     <li>brrainz.harmony</li>
   </loadAfter>
-</ModMetaData>
+<modVersion>1.0.12</modVersion></ModMetaData>
