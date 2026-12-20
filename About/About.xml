@@ -3,18 +3,45 @@
   <name>Lilly Transport Speed</name>
   <author>Lilly</author>
   <packageId>lilly.transport_speed</packageId>
-  <supportedVersions>
-    <li>1.7</li>
-  </supportedVersions>
-  <description>중력 부양선과 셔틀의 월드맵 이동 속도를 조절합니다. 셔틀은 ThingDef 종류별로 개별 배율을 설정할 수 있습니다.</description>
+  <url>https://github.com/RimWorldLilly/Lilly-Transport-Speed</url>
+  <supportedVersions><li>1.7</li></supportedVersions>
   <modDependencies>
-    <li>
-      <packageId>brrainz.harmony</packageId>
-      <displayName>Harmony</displayName>
-      <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077</steamWorkshopUrl>
-    </li>
+    <li><packageId>brrainz.harmony</packageId><displayName>Harmony</displayName><steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077</steamWorkshopUrl></li>
   </modDependencies>
-  <loadAfter>
-    <li>brrainz.harmony</li>
-  </loadAfter>
-<modVersion>1.0.12</modVersion></ModMetaData>
+  <loadAfter><li>brrainz.harmony</li></loadAfter>
+  <description>중력 부양선(Gravship)과 셔틀의 월드맵 비행 속도를 각각 조절하는 RimWorld 1.7 모드입니다. 이동 거리·연료 계산·목적지 선택을 바꾸는 대신, 각 운송 수단의 월드맵 이동 진행률 배율을 조정해 도착까지 걸리는 시간을 변경합니다.
+
+[중력 부양선]
+• 중력 부양선의 월드맵 이동 진행률에 별도 배율을 적용합니다.
+• 기본값은 1.0x이며, 0.1x~100.0x 범위에서 설정할 수 있습니다.
+
+[셔틀]
+• 기본 셔틀 배율: 개별 배율이 지정되지 않은 셔틀에 적용할 기본값입니다.
+• 종류별 배율: 현재 활성화된 모드에서 CompProperties_Shuttle을 사용하는 ThingDef를 자동 검색해 목록으로 표시합니다. 각 셔틀 종류마다 별도 배율을 지정할 수 있습니다.
+• 개별 값이 기본 셔틀 배율과 같으면 별도 덮어쓰기 대신 기본값을 사용합니다.
+• 배율은 0.1x~100.0x이며, 1.0x는 바닐라 속도입니다.
+
+[적용 범위 및 제외 대상]
+• 실제 운송 대상에 CompShuttle이 있는 TravellingTransporters 셔틀 비행에 적용됩니다. 바닐라 및 동일 컴포넌트를 사용하는 모드 셔틀을 지원합니다.
+• 일반 수송 포드의 이동은 변경하지 않습니다.
+• 연료 사용량, 타일당 연료 소모, 최대 발사 거리, 목적지 선택, 착륙 처리, 캐러밴 이동 속도는 변경하지 않습니다.
+• CompShuttle을 사용하지 않는 별도 비행 시스템을 가진 모드 차량은 별도의 호환 패치가 필요할 수 있습니다.
+• 설정은 Mod Settings에 저장됩니다. Harmony가 필요합니다.
+
+English
+Controls world-map travel speed for Gravships and shuttle flights in RimWorld 1.7. The mod changes travel progress per tick, not travel distance, fuel use, launch range, or destination logic.
+
+[Gravships]
+A dedicated multiplier changes the Gravship's world-map travel progress. The default is 1.0x (vanilla speed); the slider range is 0.1x to 100.0x.
+
+[Shuttles]
+• A default shuttle multiplier applies when a shuttle has no individual override.
+• The settings page discovers active ThingDefs containing CompProperties_Shuttle and lists them for per-shuttle multipliers.
+• Individual multipliers are saved by ThingDef. Values matching the default use the fallback setting.
+• The range is 0.1x to 100.0x; 1.0x is vanilla speed.
+
+The shuttle patch affects TravellingTransporters flights whose actual transported Thing has CompShuttle. Ordinary drop pods are not changed. Fuel use, fuel per tile, maximum launch distance, destination selection, landing, and caravan speed are unchanged. Vehicles using a separate flight system without CompShuttle need their own compatibility patch. Settings are saved in Mod Settings. Harmony is required.
+
+More details &amp; source code: https://github.com/RimWorldLilly/Lilly-Transport-Speed#readme</description>
+  <modVersion IgnoreIfNoMatchingField="True">1.0.15</modVersion>
+</ModMetaData>
