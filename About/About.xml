@@ -14,13 +14,13 @@
 
 [중력 부양선]
 • 중력 부양선의 월드맵 이동 진행률에 별도 배율을 적용합니다.
-• 기본값은 1.0x이며, 0.1x~100.0x 범위에서 설정할 수 있습니다.
+• 기본값은 1.0x이며, 최소·최대 배율은 모드 옵션에서 조정할 수 있습니다. 기본 범위는 0.1x~100.0x입니다.
 
 [셔틀]
 • 기본 셔틀 배율: 개별 배율이 지정되지 않은 셔틀에 적용할 기본값입니다.
 • 종류별 배율: 현재 활성화된 모드에서 CompProperties_Shuttle을 사용하는 ThingDef를 자동 검색해 목록으로 표시합니다. 각 셔틀 종류마다 별도 배율을 지정할 수 있습니다.
 • 개별 값이 기본 셔틀 배율과 같으면 별도 덮어쓰기 대신 기본값을 사용합니다.
-• 배율은 0.1x~100.0x이며, 1.0x는 바닐라 속도입니다.
+• 배율의 기본 범위는 0.1x~100.0x이며, 최소·최대값은 모드 옵션에서 변경할 수 있습니다. 1.0x는 바닐라 속도입니다.
 
 [적용 범위 및 제외 대상]
 • 실제 운송 대상에 CompShuttle이 있는 TravellingTransporters 셔틀 비행에 적용됩니다. 바닐라 및 동일 컴포넌트를 사용하는 모드 셔틀을 지원합니다.
@@ -33,13 +33,13 @@ English
 Controls world-map travel speed for Gravships and shuttle flights in RimWorld 1.7. The mod changes travel progress per tick, not travel distance, fuel use, launch range, or destination logic.
 
 [Gravships]
-A dedicated multiplier changes the Gravship's world-map travel progress. The default is 1.0x (vanilla speed); the slider range is 0.1x to 100.0x.
+A dedicated multiplier changes the Gravship's world-map travel progress. The default is 1.0x (vanilla speed). Minimum and maximum multipliers are configurable in Mod Settings; the default range is 0.1x to 100.0x.
 
 [Shuttles]
 • A default shuttle multiplier applies when a shuttle has no individual override.
 • The settings page discovers active ThingDefs containing CompProperties_Shuttle and lists them for per-shuttle multipliers.
 • Individual multipliers are saved by ThingDef. Values matching the default use the fallback setting.
-• The range is 0.1x to 100.0x; 1.0x is vanilla speed.
+• The default multiplier range is 0.1x to 100.0x and both bounds can be changed in Mod Settings; 1.0x is vanilla speed.
 
 The shuttle patch affects TravellingTransporters flights whose actual transported Thing has CompShuttle. Ordinary drop pods are not changed. Fuel use, fuel per tile, maximum launch distance, destination selection, landing, and caravan speed are unchanged. Vehicles using a separate flight system without CompShuttle need their own compatibility patch. Settings are saved in Mod Settings. Harmony is required.
 
@@ -54,5 +54,5 @@ License: GNU General Public License v3.0 only (GPL-3.0-only)
 Full license text: https://github.com/RimWorldLilly/Lilly-Transport-Speed/blob/main/LICENSE
 
 More details &amp; source code: https://github.com/RimWorldLilly/Lilly-Transport-Speed#readme</description>
-  <modVersion IgnoreIfNoMatchingField="True">1.0.17</modVersion>
+  <modVersion IgnoreIfNoMatchingField="True">1.0.18</modVersion>
 </ModMetaData>
